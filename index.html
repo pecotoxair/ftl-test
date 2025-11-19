@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDP Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>FDP Time Calculator</h1>
+    <label for="fdpTime">Start of FDP:</label>
+    <input type="time" id="fdpTime" step="60" value="09:15">
+
+    <label for="sectors">Number of sectors:</label>
+    <select id="sectors">
+      <option value="1">1</option>
+      <option value="2" selected>2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+      <option value="6">6</option>
+    </select>
+
+    <button id="searchBtn" disabled>Get FDP limit</button>
+
+    <p id="result">Table not loaded yet</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
